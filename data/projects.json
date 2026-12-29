@@ -60,6 +60,11 @@
       "field": "Software and Web",
       "abstract": "A web application written in TypeScript. Documentation in preparation.",
       "hash": "e3b0c44298fc1c14"
+    },
+    "ferraz-idle": {
+      "abstract": "An iPhone app (SwiftUI) that controls a self-hosted Node server, over token-authenticated HTTP, to accrue Steam playtime on up to 32 games at once. The source warns that this breaches the Steam Subscriber Agreement and risks account restriction.",
+      "field": "Software and Web",
+      "hash": "6dc4eccae4012d26"
     }
   }
 }
