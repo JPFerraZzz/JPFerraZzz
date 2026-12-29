@@ -1,137 +1,83 @@
-<div align="center">
+# João Ferraz
 
-<img src="./assets/header-static.svg" width="100%" alt="João Ferraz"/>
+Networking and Systems, ISPGAYA. Porto, Portugal.
 
-<a href="https://github.com/JPFerraZzz"><img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=600&size=22&duration=3200&pause=900&color=00FF9C&background=07090A&center=true&vCenter=true&width=900&height=60&lines=%F0%9F%9B%A1%EF%B8%8F+Building+malware+removal+tools;%F0%9F%94%90+Learning+cryptography+by+breaking+it;%F0%9F%8C%90+Designing+networks+in+Packet+Tracer;%F0%9F%94%8E+Doing+OSINT+write-ups+I+can+defend;%F0%9F%8F%A0+Self-hosting+a+homelab+on+a+Lenovo" alt="typing"/></a>
+*Cybersecurity, networks and self-hosted systems, documented in public with their limits stated.*
 
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/jpferrazpereira/"><img src="https://img.shields.io/badge/LinkedIn-0E1314?style=for-the-badge&logo=linkedin&logoColor=00FF9C"/></a>
-<img src="https://img.shields.io/badge/Porto-Portugal-0E1314?style=for-the-badge&logo=googlemaps&logoColor=00FF9C"/>
-<a href="https://jpferraz.netlify.app/en/"><img src="https://img.shields.io/badge/Website-jpferraz.netlify.app-0E1314?style=for-the-badge&logo=netlify&logoColor=00FF9C"/></a>
-<img src="https://komarev.com/ghpvc/?username=JPFerraZzz&label=Profile+views&color=00ff9c&labelColor=0e1314&style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-> 💬 *Five write-ups I can defend line by line > ten certification badges.*
+[Research notes](https://jaoresearch.duckdns.org) &nbsp;·&nbsp; [Website](https://jpferraz.netlify.app/en/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jpferrazpereira/)
 
 ---
 
-## 👋 About me
+## Cybersecurity
 
-```yaml
-name:      João Ferraz
-studying:  Networking & Systems @ ISPGAYA
-location:  Porto, Portugal
-leaning:   Cybersecurity  (over web dev)
-building:  ZeroBirus · criptografia-na-pratica · quatro-nos
-homelab:   Lenovo · Pi-hole · Nginx · Docker · Cloudflare
-mindset:   build it to understand it
-```
+### [Research Notes](https://github.com/JPFerraZzz/research-blog)
 
----
+Source of a research blog on penetration testing, API analysis and the security of language models, with commits signed with GPG.
 
-## 🆕 Latest projects
+<sub>CSS &nbsp;·&nbsp; Revised December 2026</sub>
 
-| 📅 When | 🔥 Project |
-|---|---|
-| **12 Nov** | 🌐 **quatro-nos**: final *Performance Report I* and project plan delivered |
-| **10 Nov** | 🔐 **criptografia-na-pratica**: phases 2→5 live (asymmetric, hybrid, PGP, *and what goes wrong*) |
-| **28 Oct** | 🛡️ **ZeroBirus**: [`Alpha v1.0`](https://github.com/JPFerraZzz/ZeroBirus/releases) pre-release, removal phase merged |
-| **20 Oct** | 📝 **neatpad**: editor/save fixes, touch sizing, installable PWA |
+### [ZeroBirus](https://github.com/JPFerraZzz/ZeroBirus)
 
----
+A portable Windows tool that guides the detection and removal of miners, trojans and other malware. Scanning is read-only, changes require authorisation and can be undone. Alpha release.
 
-## 🚀 Featured projects
+<sub>Python &nbsp;·&nbsp; Revised December 2026</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Cryptography in Practice](https://github.com/JPFerraZzz/criptografia-na-pratica)
 
-### 🛡️ [ZeroBirus](https://github.com/JPFerraZzz/ZeroBirus)
-Portable Windows tool that **detects and removes miners, trojans and other malware**.
+A self-directed study of cryptography, from annotated reading to demonstrations of symmetric, asymmetric, hybrid and PGP schemes and of the ways they fail. Under review; not for protecting real data.
 
-![Python](https://img.shields.io/badge/-Python-0E1314?style=flat-square&logo=python&logoColor=00FF9C) ![Windows](https://img.shields.io/badge/-Windows-0E1314?style=flat-square&logo=windows&logoColor=00FF9C)
+<sub>HTML &nbsp;·&nbsp; Revised November 2026</sub>
 
-[![ZeroBirus](https://github-readme-stats.vercel.app/api/pin/?username=JPFerraZzz&repo=ZeroBirus&bg_color=0E1314&title_color=00FF9C&text_color=EEF3EF&icon_color=6DF2B0&border_color=1F2A26&border_radius=14)](https://github.com/JPFerraZzz/ZeroBirus)
+### [Passive Reconnaissance with theHarvester](https://github.com/JPFerraZzz/osint-theharvester-report)
 
-</td>
-<td width="50%" valign="top">
+A passive reconnaissance report using theHarvester on public sources, describing what can be learned about organisations and infrastructure without unauthorised access.
 
-### 🔐 [criptografia-na-pratica](https://github.com/JPFerraZzz/criptografia-na-pratica)
-Self-taught cryptography: from a book summary to **demos running in the browser and terminal**.
-
-![WebCrypto](https://img.shields.io/badge/-WebCrypto-0E1314?style=flat-square&logo=javascript&logoColor=00FF9C) ![OpenPGP](https://img.shields.io/badge/-OpenPGP-0E1314?style=flat-square) ![HTML5](https://img.shields.io/badge/-HTML5-0E1314?style=flat-square&logo=html5&logoColor=00FF9C)
-
-[![criptografia-na-pratica](https://github-readme-stats.vercel.app/api/pin/?username=JPFerraZzz&repo=criptografia-na-pratica&bg_color=0E1314&title_color=00FF9C&text_color=EEF3EF&icon_color=6DF2B0&border_color=1F2A26&border_radius=14)](https://github.com/JPFerraZzz/criptografia-na-pratica)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [quatro-nos](https://github.com/JPFerraZzz/quatro-nos)
-ISPGAYA networking lab: **4 remote nodes + 1 central**, built in Packet Tracer.
-
-![Packet Tracer](https://img.shields.io/badge/-Packet%20Tracer-0E1314?style=flat-square&logo=cisco&logoColor=00FF9C)
-
-[![quatro-nos](https://github-readme-stats.vercel.app/api/pin/?username=JPFerraZzz&repo=quatro-nos&bg_color=0E1314&title_color=00FF9C&text_color=EEF3EF&icon_color=6DF2B0&border_color=1F2A26&border_radius=14)](https://github.com/JPFerraZzz/quatro-nos)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔎 [osint-theharvester-report](https://github.com/JPFerraZzz/osint-theharvester-report)
-OSINT investigation with theHarvester: **nasa.gov, rapid7.com** and a personal server.
-
-![OSINT](https://img.shields.io/badge/-OSINT-0E1314?style=flat-square) ![theHarvester](https://img.shields.io/badge/-theHarvester-0E1314?style=flat-square)
-
-[![osint-theharvester-report](https://github-readme-stats.vercel.app/api/pin/?username=JPFerraZzz&repo=osint-theharvester-report&bg_color=0E1314&title_color=00FF9C&text_color=EEF3EF&icon_color=6DF2B0&border_color=1F2A26&border_radius=14)](https://github.com/JPFerraZzz/osint-theharvester-report)
-
-</td>
-</tr>
-</table>
+<sub>Revised April 2026</sub>
 
 ---
 
-## 🧰 Tech stack
+## Networks and Systems
 
-<div align="center">
+### [FerrazOS](https://github.com/JPFerraZzz/FerrazOS)
 
-<img src="./assets/techstack-v3.svg" width="100%" alt="Tech stack: Security, Systems, Code, Web"/>
+A personal Linux system based on Ubuntu 26.04 with XFCE, built to run live from a USB drive, with an encrypted store, or installed with full-disk encryption.
 
-</div>
+<sub>HTML &nbsp;·&nbsp; Revised December 2026 &nbsp;·&nbsp; <a href="https://jpferrazzz.github.io/FerrazOS/">Online</a></sub>
 
----
+### [Quatro Nós](https://github.com/JPFerraZzz/quatro-nos)
 
-## 📊 GitHub stats
+Group coursework for a networking laboratory at ISPGAYA: an enterprise network of four remote sites and one central site, designed and simulated in Cisco Packet Tracer.
 
-<div align="center">
-
-<img height="180" src="./assets/stats-overview.svg" alt="Overview"/>
-<img height="180" src="./assets/languages-auto.svg" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com/?user=JPFerraZzz&background=0E1314&border=1F2A26&stroke=1F2A26&ring=00FF9C&fire=6DF2B0&currStreakNum=EEF3EF&sideNums=EEF3EF&currStreakLabel=00FF9C&sideLabels=AAB6AF&dates=AAB6AF&border_radius=14"/>
-
-<img height="180" src="./assets/stats-weekday.svg" alt="Contributions by weekday"/>
-<br/>
-<img src="./assets/stats-months.svg" width="100%" alt="Contributions per month"/>
-
-</div>
-
-## 🐍 Contribution snake
-
-<div align="center">
-  <img alt="snake" src="https://raw.githubusercontent.com/JPFerraZzz/JPFerraZzz/output/github-snake.svg">
-</div>
+<sub>Revised December 2026</sub>
 
 ---
 
-<div align="center">
+## Software and Web
 
-**Networks · malware analysis · applied cryptography · OSINT · homelabs**
+### [Ferraz Times](https://github.com/JPFerraZzz/ferraztimes)
 
-<img src="./assets/footer.svg" width="100%" alt="footer"/>
+A personal daily newspaper: a self-hosted Python server selects and translates the news, and an iPhone app presents it in an e-reader layout.
 
-</div>
+<sub>Python &nbsp;·&nbsp; Revised December 2026</sub>
+
+### [FerrazTV](https://github.com/JPFerraZzz/jellyferraztv)
+
+A personal fork of the Jellyfin client for Android TV (GPL-2.0), with its own identity and home screen. It builds, but has not yet been tested on a television.
+
+<sub>Kotlin &nbsp;·&nbsp; Fork &nbsp;·&nbsp; Revised December 2026</sub>
+
+### [NeatPad](https://github.com/JPFerraZzz/neatpad)
+
+A technical notebook for the web, installable as a progressive web application, with categories, a rich-text editor and version history.
+
+<sub>JavaScript &nbsp;·&nbsp; Revised October 2026 &nbsp;·&nbsp; <a href="https://neatpad.duckdns.org/">Online</a></sub>
+
+### [PlayInfinity](https://github.com/JPFerraZzz/play-infinity)
+
+A web application written in TypeScript. Documentation in preparation.
+
+<sub>TypeScript &nbsp;·&nbsp; Revised May 2026</sub>
+
+---
+
+<sub>Index of public work, revised automatically. Last revision 29 December 2026.</sub>

@@ -1,0 +1,65 @@
+{
+  "exclude": [
+    "JPFerraZzz"
+  ],
+  "repos": {
+    "ZeroBirus": {
+      "field": "Cybersecurity",
+      "abstract": "A portable Windows tool that guides the detection and removal of miners, trojans and other malware. Scanning is read-only, changes require authorisation and can be undone. Alpha release.",
+      "hash": "cc711a699a5ebad5"
+    },
+    "criptografia-na-pratica": {
+      "title": "Cryptography in Practice",
+      "field": "Cybersecurity",
+      "abstract": "A self-directed study of cryptography, from annotated reading to demonstrations of symmetric, asymmetric, hybrid and PGP schemes and of the ways they fail. Under review; not for protecting real data.",
+      "hash": "b86feed0e039bdbb"
+    },
+    "osint-theharvester-report": {
+      "title": "Passive Reconnaissance with theHarvester",
+      "field": "Cybersecurity",
+      "abstract": "A passive reconnaissance report using theHarvester on public sources, describing what can be learned about organisations and infrastructure without unauthorised access.",
+      "hash": "019a11f7a60688dd"
+    },
+    "research-blog": {
+      "title": "Research Notes",
+      "field": "Cybersecurity",
+      "abstract": "Source of a research blog on penetration testing, API analysis and the security of language models, with commits signed with GPG.",
+      "hash": "ba81eaf14b3942ab"
+    },
+    "FerrazOS": {
+      "field": "Networks and Systems",
+      "abstract": "A personal Linux system based on Ubuntu 26.04 with XFCE, built to run live from a USB drive, with an encrypted store, or installed with full-disk encryption.",
+      "hash": "68c950617fd2dbdf"
+    },
+    "quatro-nos": {
+      "title": "Quatro Nós",
+      "field": "Networks and Systems",
+      "abstract": "Group coursework for a networking laboratory at ISPGAYA: an enterprise network of four remote sites and one central site, designed and simulated in Cisco Packet Tracer.",
+      "hash": "05d21c94da919a0f"
+    },
+    "ferraztimes": {
+      "title": "Ferraz Times",
+      "field": "Software and Web",
+      "abstract": "A personal daily newspaper: a self-hosted Python server selects and translates the news, and an iPhone app presents it in an e-reader layout.",
+      "hash": "51ee75b76d254bdf"
+    },
+    "neatpad": {
+      "title": "NeatPad",
+      "field": "Software and Web",
+      "abstract": "A technical notebook for the web, installable as a progressive web application, with categories, a rich-text editor and version history.",
+      "hash": "f661b2c8c34f485d"
+    },
+    "jellyferraztv": {
+      "title": "FerrazTV",
+      "field": "Software and Web",
+      "abstract": "A personal fork of the Jellyfin client for Android TV (GPL-2.0), with its own identity and home screen. It builds, but has not yet been tested on a television.",
+      "hash": "25663decf6eb0859"
+    },
+    "play-infinity": {
+      "title": "PlayInfinity",
+      "field": "Software and Web",
+      "abstract": "A web application written in TypeScript. Documentation in preparation.",
+      "hash": "e3b0c44298fc1c14"
+    }
+  }
+}
