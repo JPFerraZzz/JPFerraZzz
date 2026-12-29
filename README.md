@@ -1,83 +1,19 @@
-# João Ferraz
+<picture><source media="(max-width: 600px)" srcset="assets/masthead-narrow.svg"><img src="assets/masthead.svg" width="100%" alt="João Ferraz. Investigations in cybersecurity, networks and self-hosted systems."></picture>
 
-Networking and Systems, ISPGAYA. Porto, Portugal.
+<picture><source media="(max-width: 600px)" srcset="assets/section-1-narrow.svg"><img src="assets/section-1.svg" width="100%" alt="Cybersecurity"></picture>
+<a href="https://github.com/JPFerraZzz/research-blog"><picture><source media="(max-width: 600px)" srcset="assets/article-research-blog-narrow.svg"><img src="assets/article-research-blog.svg" width="100%" alt="Research Notes. Source of a research blog on penetration testing, API analysis and the security of language models, with commits signed with GPG."></picture></a>
+<a href="https://github.com/JPFerraZzz/ZeroBirus"><picture><source media="(max-width: 600px)" srcset="assets/article-ZeroBirus-narrow.svg"><img src="assets/article-ZeroBirus.svg" width="100%" alt="ZeroBirus. A portable Windows tool that guides the detection and removal of miners, trojans and other malware. Scanning is read-only, changes require authorisation and can be undone. Alpha release."></picture></a>
+<a href="https://github.com/JPFerraZzz/criptografia-na-pratica"><picture><source media="(max-width: 600px)" srcset="assets/article-criptografia-na-pratica-narrow.svg"><img src="assets/article-criptografia-na-pratica.svg" width="100%" alt="Cryptography in Practice. A self-directed study of cryptography, from annotated reading to demonstrations of symmetric, asymmetric, hybrid and PGP schemes and of the ways they fail. Under review; not for protecting real data."></picture></a>
+<a href="https://github.com/JPFerraZzz/osint-theharvester-report"><picture><source media="(max-width: 600px)" srcset="assets/article-osint-theharvester-report-narrow.svg"><img src="assets/article-osint-theharvester-report.svg" width="100%" alt="Passive Reconnaissance with theHarvester. A passive reconnaissance report using theHarvester on public sources, describing what can be learned about organisations and infrastructure without unauthorised access."></picture></a>
 
-*Cybersecurity, networks and self-hosted systems, documented in public with their limits stated.*
+<picture><source media="(max-width: 600px)" srcset="assets/section-2-narrow.svg"><img src="assets/section-2.svg" width="100%" alt="Networks and Systems"></picture>
+<a href="https://github.com/JPFerraZzz/FerrazOS"><picture><source media="(max-width: 600px)" srcset="assets/article-FerrazOS-narrow.svg"><img src="assets/article-FerrazOS.svg" width="100%" alt="FerrazOS. A personal Linux system based on Ubuntu 26.04 with XFCE, built to run live from a USB drive, with an encrypted store, or installed with full-disk encryption."></picture></a>
+<a href="https://github.com/JPFerraZzz/quatro-nos"><picture><source media="(max-width: 600px)" srcset="assets/article-quatro-nos-narrow.svg"><img src="assets/article-quatro-nos.svg" width="100%" alt="Quatro Nós. Group coursework for a networking laboratory at ISPGAYA: an enterprise network of four remote sites and one central site, designed and simulated in Cisco Packet Tracer."></picture></a>
 
-[Research notes](https://jaoresearch.duckdns.org) &nbsp;·&nbsp; [Website](https://jpferraz.netlify.app/en/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jpferrazpereira/)
+<picture><source media="(max-width: 600px)" srcset="assets/section-3-narrow.svg"><img src="assets/section-3.svg" width="100%" alt="Software and Web"></picture>
+<a href="https://github.com/JPFerraZzz/ferraztimes"><picture><source media="(max-width: 600px)" srcset="assets/article-ferraztimes-narrow.svg"><img src="assets/article-ferraztimes.svg" width="100%" alt="Ferraz Times. A personal daily newspaper: a self-hosted Python server selects and translates the news, and an iPhone app presents it in an e-reader layout."></picture></a>
+<a href="https://github.com/JPFerraZzz/jellyferraztv"><picture><source media="(max-width: 600px)" srcset="assets/article-jellyferraztv-narrow.svg"><img src="assets/article-jellyferraztv.svg" width="100%" alt="FerrazTV. A personal fork of the Jellyfin client for Android TV (GPL-2.0), with its own identity and home screen. It builds, but has not yet been tested on a television."></picture></a>
+<a href="https://github.com/JPFerraZzz/neatpad"><picture><source media="(max-width: 600px)" srcset="assets/article-neatpad-narrow.svg"><img src="assets/article-neatpad.svg" width="100%" alt="NeatPad. A technical notebook for the web, installable as a progressive web application, with categories, a rich-text editor and version history."></picture></a>
+<a href="https://github.com/JPFerraZzz/play-infinity"><picture><source media="(max-width: 600px)" srcset="assets/article-play-infinity-narrow.svg"><img src="assets/article-play-infinity.svg" width="100%" alt="PlayInfinity. A web application written in TypeScript. Documentation in preparation."></picture></a>
 
----
-
-## Cybersecurity
-
-### [Research Notes](https://github.com/JPFerraZzz/research-blog)
-
-Source of a research blog on penetration testing, API analysis and the security of language models, with commits signed with GPG.
-
-<sub>CSS &nbsp;·&nbsp; Revised December 2026</sub>
-
-### [ZeroBirus](https://github.com/JPFerraZzz/ZeroBirus)
-
-A portable Windows tool that guides the detection and removal of miners, trojans and other malware. Scanning is read-only, changes require authorisation and can be undone. Alpha release.
-
-<sub>Python &nbsp;·&nbsp; Revised December 2026</sub>
-
-### [Cryptography in Practice](https://github.com/JPFerraZzz/criptografia-na-pratica)
-
-A self-directed study of cryptography, from annotated reading to demonstrations of symmetric, asymmetric, hybrid and PGP schemes and of the ways they fail. Under review; not for protecting real data.
-
-<sub>HTML &nbsp;·&nbsp; Revised November 2026</sub>
-
-### [Passive Reconnaissance with theHarvester](https://github.com/JPFerraZzz/osint-theharvester-report)
-
-A passive reconnaissance report using theHarvester on public sources, describing what can be learned about organisations and infrastructure without unauthorised access.
-
-<sub>Revised April 2026</sub>
-
----
-
-## Networks and Systems
-
-### [FerrazOS](https://github.com/JPFerraZzz/FerrazOS)
-
-A personal Linux system based on Ubuntu 26.04 with XFCE, built to run live from a USB drive, with an encrypted store, or installed with full-disk encryption.
-
-<sub>HTML &nbsp;·&nbsp; Revised December 2026 &nbsp;·&nbsp; <a href="https://jpferrazzz.github.io/FerrazOS/">Online</a></sub>
-
-### [Quatro Nós](https://github.com/JPFerraZzz/quatro-nos)
-
-Group coursework for a networking laboratory at ISPGAYA: an enterprise network of four remote sites and one central site, designed and simulated in Cisco Packet Tracer.
-
-<sub>Revised December 2026</sub>
-
----
-
-## Software and Web
-
-### [Ferraz Times](https://github.com/JPFerraZzz/ferraztimes)
-
-A personal daily newspaper: a self-hosted Python server selects and translates the news, and an iPhone app presents it in an e-reader layout.
-
-<sub>Python &nbsp;·&nbsp; Revised December 2026</sub>
-
-### [FerrazTV](https://github.com/JPFerraZzz/jellyferraztv)
-
-A personal fork of the Jellyfin client for Android TV (GPL-2.0), with its own identity and home screen. It builds, but has not yet been tested on a television.
-
-<sub>Kotlin &nbsp;·&nbsp; Fork &nbsp;·&nbsp; Revised December 2026</sub>
-
-### [NeatPad](https://github.com/JPFerraZzz/neatpad)
-
-A technical notebook for the web, installable as a progressive web application, with categories, a rich-text editor and version history.
-
-<sub>JavaScript &nbsp;·&nbsp; Revised October 2026 &nbsp;·&nbsp; <a href="https://neatpad.duckdns.org/">Online</a></sub>
-
-### [PlayInfinity](https://github.com/JPFerraZzz/play-infinity)
-
-A web application written in TypeScript. Documentation in preparation.
-
-<sub>TypeScript &nbsp;·&nbsp; Revised May 2026</sub>
-
----
-
-<sub>Index of public work, revised automatically. Last revision 29 December 2026.</sub>
+<p align="center"><a href="https://jaoresearch.duckdns.org">Research notes</a> &nbsp;·&nbsp; <a href="https://jpferraz.netlify.app/en/">Website</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jpferrazpereira/">LinkedIn</a></p>

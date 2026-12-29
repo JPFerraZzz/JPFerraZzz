@@ -7,15 +7,18 @@ import os
 import re
 import subprocess
 import sys
+import textwrap
 import unicodedata
 import urllib.error
 import urllib.request
-from datetime import date, datetime
+from datetime import datetime
+from html import escape
 
 USER = "JPFerraZzz"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "projects.json")
 README = os.path.join(ROOT, "README.md")
+ASSETS = os.path.join(ROOT, "assets")
 FIELDS = ["Cybersecurity", "Networks and Systems", "Software and Web"]
 PENDING = "Documentation in preparation."
 
@@ -67,27 +70,121 @@ def describe(repo, readme):
     return None
 
 
+NAVY, INK, PAPER, LINE, GOLD, GREY = "#0f2340", "#23262d", "#fbfaf6", "#d9d4c7", "#b08d4f", "#6b6e76"
+SERIF = "'EB Garamond', Garamond, Georgia, 'Times New Roman', serif"
+SANS = "'Helvetica Neue', Helvetica, Arial, sans-serif"
+ROMAN = ["I", "II", "III", "IV", "V"]
+
+
+def text(x, y, content, size, fill=INK, family=SERIF, extra=""):
+    return (f'<text x="{x}" y="{y}" font-family="{family}" font-size="{size}" fill="{fill}" {extra}>'
+            f'{escape(content)}</text>')
+
+
+def caps(x, y, content, size, fill=GREY, extra=""):
+    return text(x, y, content.upper(), size, fill, SANS, f'letter-spacing="{size * 0.16:.1f}" {extra}')
+
+
+def rule(x1, x2, y, colour=LINE, width=1):
+    return f'<line x1="{x1}" x2="{x2}" y1="{y}" y2="{y}" stroke="{colour}" stroke-width="{width}"/>'
+
+
+def svg(width, height, background, parts):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+            f'viewBox="0 0 {width} {height}"><rect width="{width}" height="{height}" fill="{background}"/>'
+            + "".join(parts) + "</svg>\n")
+
+
+def masthead(width, issue):
+    narrow = width < 600
+    m, mid = (22 if narrow else 44), width / 2
+    centre = 'text-anchor="middle"'
+    lines = (["Investigations in cybersecurity,", "networks and self-hosted systems"] if narrow
+             else ["Investigations in cybersecurity, networks and self-hosted systems"])
+    height = 270 + 26 * len(lines)
+    p = [rule(m, width - m, 26, GOLD, 3), rule(m, width - m, 33, GOLD),
+         caps(mid, 70, "Networking · Systems · Security", 10 if narrow else 12, "#c9d2e2", centre),
+         text(mid, 148, "João Ferraz", 50 if narrow else 68, "#ffffff", extra=centre),
+         rule(mid - 32, mid + 32, 176, GOLD)]
+    for n, line in enumerate(lines):
+        p.append(text(mid, 212 + 26 * n, line, 18 if narrow else 21, "#dfe4ee",
+                      extra=centre + ' font-style="italic"'))
+    p += [rule(m, width - m, height - 46, "#39507a"),
+          caps(m, height - 20, "ISPGAYA · Porto", 10, "#c9d2e2"),
+          caps(width - m, height - 20, issue.split(" · ")[-1] if narrow else issue, 10, "#c9d2e2", 'text-anchor="end"')]
+    return svg(width, height, NAVY, p)
+
+
+def heading(width, number, title):
+    m = 22 if width < 600 else 44
+    return svg(width, 84, PAPER, [
+        text(m, 54, f"{number}.", 24, GOLD), text(m + 42, 54, title, 26 if width < 600 else 30, NAVY),
+        rule(m, width - m, 72, NAVY, 2)])
+
+
+def article(width, number, title, abstract, meta):
+    narrow = width < 600
+    m = 22 if narrow else 44
+    left = m if narrow else 110
+    size = 16 if narrow else 18
+    body = textwrap.wrap(abstract, 46 if narrow else 80)
+    heads = textwrap.wrap(title, 30 if narrow else 58)
+    p, y = [], 34
+    if narrow:
+        p.append(text(m, y, f"{number:02d}", 14, GOLD))
+        y += 28
+    else:
+        p.append(text(m, y + 8, f"{number:02d}", 30, GOLD))
+        y += 6
+    for line in heads:
+        p.append(text(left, y, line, 22 if narrow else 27, NAVY))
+        y += 31
+    y += 2
+    for line in body:
+        p.append(text(left, y, line, size, INK))
+        y += size + 8
+    y += 10
+    p.append(caps(left, y, meta, 9 if narrow else 10))
+    p.append(rule(m, width - m, y + 24))
+    return svg(width, y + 26, PAPER, p)
+
+
 def render(repos, entries):
-    out = ["# João Ferraz", "",
-           "Networking and Systems, ISPGAYA. Porto, Portugal.", "",
-           "*Cybersecurity, networks and self-hosted systems, documented in public with their limits stated.*", "",
-           "[Research notes](https://jaoresearch.duckdns.org) &nbsp;·&nbsp; "
-           "[Website](https://jpferraz.netlify.app/en/) &nbsp;·&nbsp; "
-           "[LinkedIn](https://www.linkedin.com/in/jpferrazpereira/)"]
+    """Returns the README body and the images it uses, as {file name: content}."""
+    images = {}
+
+    def picture(name, alt, make):
+        images[f"{name}.svg"], images[f"{name}-narrow.svg"] = make(880), make(420)
+        return (f'<picture><source media="(max-width: 600px)" srcset="assets/{name}-narrow.svg">'
+                f'<img src="assets/{name}.svg" width="100%" alt="{escape(alt, quote=True)}"></picture>')
+
+    def month(r):
+        return datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")).strftime("%B %Y")
+
+    issue = f"Index · {month(repos[0])}" if repos else "Index"
+    out = [picture("masthead", "João Ferraz. Investigations in cybersecurity, networks and self-hosted systems.",
+                   lambda w: masthead(w, issue)), ""]
+    number = section = 0
     for field in FIELDS:
         chosen = [r for r in repos if entries[r["name"]]["field"] == field]
         if not chosen:
             continue
-        out += ["", "---", "", f"## {field}"]
+        roman = ROMAN[section]
+        section += 1
+        out.append(picture(f"section-{section}", field, lambda w: heading(w, roman, field)))
         for r in chosen:
+            number += 1
             e = entries[r["name"]]
-            when = datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")).strftime("%B %Y")
-            meta = [r["language"], "Fork" if r["fork"] else None, f"Revised {when}"]
-            if r.get("homepage") and r["homepage"].startswith("https://") and not r["fork"]:
-                meta.append(f'<a href="{r["homepage"]}">Online</a>')
-            out += ["", f"### [{e.get('title') or r['name']}]({r['html_url']})", "", e["abstract"], "",
-                    f"<sub>{' &nbsp;·&nbsp; '.join(m for m in meta if m)}</sub>"]
-    return "\n".join(out) + "\n\n---\n\n"
+            title = e.get("title") or r["name"]
+            meta = " · ".join(x for x in (r["language"], "Fork" if r["fork"] else None, f"Revised {month(r)}") if x)
+            image = picture(f"article-{r['name']}", f"{title}. {e['abstract']}",
+                            lambda w: article(w, number, title, e["abstract"], meta))
+            out.append(f'<a href="{r["html_url"]}">{image}</a>')
+        out.append("")
+    out += ['<p align="center"><a href="https://jaoresearch.duckdns.org">Research notes</a> &nbsp;·&nbsp; '
+            '<a href="https://jpferraz.netlify.app/en/">Website</a> &nbsp;·&nbsp; '
+            '<a href="https://www.linkedin.com/in/jpferrazpereira/">LinkedIn</a></p>', ""]
+    return "\n".join(out), images
 
 
 def main():
@@ -110,15 +207,16 @@ def main():
         elif not e:
             entries[r["name"]] = {"abstract": PENDING, "field": "Software and Web", "hash": None if readme else digest}
 
-    body = render(repos, entries)
-    try:
-        with open(README, encoding="utf-8") as f:
-            old = f.read()
-    except FileNotFoundError:
-        old = ""
-    if not old.startswith(body):  # the date only moves when the content does
-        with open(README, "w", encoding="utf-8") as f:
-            f.write(body + f"<sub>Index of public work, revised automatically. Last revision {date.today():%d %B %Y}.</sub>\n")
+    body, images = render(repos, entries)
+    os.makedirs(ASSETS, exist_ok=True)
+    for name in os.listdir(ASSETS):
+        if name not in images:
+            os.unlink(os.path.join(ASSETS, name))
+    for name, content in images.items():
+        with open(os.path.join(ASSETS, name), "w", encoding="utf-8") as f:
+            f.write(content)
+    with open(README, "w", encoding="utf-8") as f:
+        f.write(body)
     with open(DATA, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")
